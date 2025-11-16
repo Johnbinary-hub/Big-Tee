@@ -1,0 +1,53 @@
+/* ===== PAGE SETUP ===== */
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: "Poppins", sans-serif;
+    background: #111;
+    color: white;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+/* ===== GRID CONTAINER ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-gap: 25px;
+}
+
+/* ===== PRODUCT CARD ===== */
+.product-card {
+    background: #1a1a1a;
+    border-radius: 14px;
+    padding: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.product-card h4 {
+    margin: 15px 0 5px;
+    font-size: 20px;
+}
+
+.product-card p {
+    font-size: 16px;
+    opacity: 0.8;
+}
